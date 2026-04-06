@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pair Plan"
+  short_description: "Turn a brief into a short executable plan"
+  default_prompt: "Use $pair-plan to turn this approved brief into a short plan."

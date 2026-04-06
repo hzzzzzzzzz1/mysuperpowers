@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pair Finish"
+  short_description: "Close work cleanly with the checks that matter"
+  default_prompt: "Use $pair-finish to close out this completed task."

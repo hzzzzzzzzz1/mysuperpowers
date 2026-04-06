@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pair Improve Skill"
+  short_description: "Improve this workflow framework without adding bloat"
+  default_prompt: "Use $pair-improve-skill to refine this workflow framework."

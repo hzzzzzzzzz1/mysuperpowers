@@ -1,0 +1,20 @@
+name: validate-skills
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check skill files
+        shell: bash
+        run: |
+          set -euo pipefail
+          for dir in skills/*; do
+            test -d "$dir"
+            test -f "$dir/SKILL.md"
+            test -f "$dir/agents/openai.yaml"
+          done

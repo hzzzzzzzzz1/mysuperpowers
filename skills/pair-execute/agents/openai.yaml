@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pair Execute"
+  short_description: "Do the next approved task with minimal ceremony"
+  default_prompt: "Use $pair-execute to do the next approved task."

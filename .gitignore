@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+.worktrees/
+.private-journal/
+.claude/
+.cursor/
+node_modules/
+dist/
+build/

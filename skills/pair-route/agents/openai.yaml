@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pair Route"
+  short_description: "Route work to quick, standard, or deep"
+  default_prompt: "Use $pair-route to pick the lightest safe workflow for this task."

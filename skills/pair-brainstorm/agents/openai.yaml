@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pair Brainstorm"
+  short_description: "Align scope fast and produce a compact brief"
+  default_prompt: "Use $pair-brainstorm to clarify this request and produce a brief."

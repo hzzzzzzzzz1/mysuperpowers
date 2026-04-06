@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pair Debug Verify"
+  short_description: "Find root cause and prove the fix"
+  default_prompt: "Use $pair-debug-verify to diagnose this issue and verify the fix."
